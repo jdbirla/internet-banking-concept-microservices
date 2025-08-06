@@ -6,7 +6,7 @@ This source code was developed for Java based microservices tutorial series from
 
 In this article series I’m going to explain using internet banking API concept with spring boot based microserices architecture. Initially I’ll develop the core API which will evolve as a full fledged REST API collection until deployments.
 
-### Microservices Inside This Project
+### Microservices Inside This Project  
 
 Here this project consist of mainly 6 microservices and those are,
 
@@ -67,6 +67,8 @@ Article series
 [11. Microservices – Centralized Configurations With Spring Cloud Config](https://javatodev.com/microservices-centralized-configurations-with-spring-cloud-config/)
 
 #### Author
+
+##Test cannges new
 
 <h1 align="center">Hi 👋, I'm Chinthaka Dinadasa</h1>
 <h3 align="center">A Passionate Java Fullstack Developer from Sri Lanka and Author of JavatoDev.com</h3>
